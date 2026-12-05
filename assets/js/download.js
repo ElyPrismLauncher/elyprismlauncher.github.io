@@ -1,4 +1,4 @@
-const version = "11.1.2";
+const version = "12.0.0";
 const owner = "ElyPrismLauncher";
 const repo = "Launcher";
 
@@ -41,8 +41,6 @@ document.getElementById("macos-dmg").href = `${baseurl}/PineconeMC-macOS-${versi
 document.getElementById("macos-zip").href = `${baseurl}/PineconeMC-macOS-${version}.zip`;
 document.getElementById("mingw-64-setup").href = `${baseurl}/PineconeMC-Windows-MinGW-w64-Setup-${version}.exe`;
 document.getElementById("mingw-64-portable").href = `${baseurl}/PineconeMC-Windows-MinGW-w64-Portable-${version}.zip`;
-document.getElementById("mingw-arm-setup").href = `${baseurl}/PineconeMC-Windows-MinGW-arm64-Setup-${version}.exe`;
-document.getElementById("mingw-arm-portable").href = `${baseurl}/PineconeMC-Windows-MinGW-arm64-Portable-${version}.zip`;
 document.getElementById("msvc-64-setup").href = `${baseurl}/PineconeMC-Windows-MSVC-Setup-${version}.exe`;
 document.getElementById("msvc-64-portable").href = `${baseurl}/PineconeMC-Windows-MSVC-Portable-${version}.zip`;
 document.getElementById("msvc-arm-setup").href = `${baseurl}/PineconeMC-Windows-MSVC-arm64-Setup-${version}.exe`;
