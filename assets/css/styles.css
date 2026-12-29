@@ -24,6 +24,11 @@ body {
 }
 
 /* multi-purpose class very handy and stuff */
+.partly-disabled {
+    color: var(--white-3);
+    filter: saturate(0.35);
+}
+
 .disabled {
     color: var(--white-3);
     filter: saturate(0);
