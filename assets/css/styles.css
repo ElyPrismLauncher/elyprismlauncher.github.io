@@ -29,7 +29,7 @@ body {
     filter: saturate(0.35);
 }
 
-.partly-disabled a{
+.disabled a{
     color: var(--white-3);
 }
 
